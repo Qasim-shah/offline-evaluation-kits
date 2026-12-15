@@ -1,0 +1,43 @@
+{
+  "task": "Where does the reading passage begin?",
+  "instructions": "Slashes separate lines, including blank ones. Only an exact --- on line 1 opens a possible header. Otherwise return body. Until a matching --- require one or more unique lowercase ASCII keys, each followed by a colon and a nonempty uppercase ASCII value on the same line. On the first malformed line, duplicate key or empty block return review followed by that one-based line number. If still open at end return unclosed. For a valid header report keys only, comma-separated in order, a slash and the first following line number or end if absent. Never repeat field values.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "space": {
+      "text": "---/tone:SOFT/shape:ARC/---//story"
+    },
+    "later": {
+      "text": "title/---/hue:RED/---"
+    },
+    "empty": {
+      "text": "---/---/tail"
+    },
+    "missing": {
+      "text": "---/tag:UP"
+    },
+    "duplicate": {
+      "text": "---/a:X/a:Y/---"
+    },
+    "complex": {
+      "text": "---/a:X:Y/---"
+    },
+    "blank": {
+      "text": "/---/a:B/---"
+    },
+    "only": {
+      "text": "---/x:Y/---"
+    },
+    "nested": {
+      "text": "---/m:N/---/---/p:Q/---"
+    },
+    "invalid": {
+      "text": "---/Title:X/---"
+    },
+    "unfinished": {
+      "text": "---/key:/note"
+    },
+    "marker": {
+      "text": "----/k:Y/---"
+    }
+  }
+}

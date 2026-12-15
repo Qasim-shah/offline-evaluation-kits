@@ -1,0 +1,14 @@
+{
+  "title": "skip/X0",
+  "plain": "body/0A",
+  "changed": "both/AA",
+  "first-finish": "both,both/AA",
+  "revert": "both/AA",
+  "touch": "both/AA",
+  "prior": "skip/XY",
+  "two": "body,both/BB",
+  "both-edited": "body/XA",
+  "pending": "both/XA",
+  "later": "both,both/BB",
+  "rescue": "skip,skip/0X"
+}

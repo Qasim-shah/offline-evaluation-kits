@@ -1,0 +1,55 @@
+{
+  "task": "Does a review sample give each source a turn?",
+  "instructions": "Items are space-separated source/time pairs in original order. A single uppercase letter identifies a source. Group all uncited items marked - together. Within each group order by decreasing integer time, breaking ties by earlier input position. In each round visit groups alphabetically with the uncited group last, taking one remaining item per group. Skip exhausted groups. Stop at limit or exhaustion. Return one-based input positions in selection order, comma-separated, or - for none.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "crowding": {
+      "limit": "2",
+      "items": "A/8 A/9 B/1"
+    },
+    "unnamed": {
+      "limit": "3",
+      "items": "-/8 -/9 A/1 B/0"
+    },
+    "tie": {
+      "limit": "2",
+      "items": "A/7 A/7"
+    },
+    "partial": {
+      "limit": "2",
+      "items": "C/9 A/3 B/4"
+    },
+    "exhaust": {
+      "limit": "6",
+      "items": "B/1 B/4 A/8 B/9"
+    },
+    "none": {
+      "limit": "4",
+      "items": ""
+    },
+    "zero": {
+      "limit": "0",
+      "items": "A/2"
+    },
+    "mixed": {
+      "limit": "5",
+      "items": "B/8 A/1 -/7 B/9 A/0"
+    },
+    "numeric": {
+      "limit": "2",
+      "items": "Z/9 Z/10 Z/1"
+    },
+    "one": {
+      "limit": "9",
+      "items": "-/10 -/20"
+    },
+    "gap": {
+      "limit": "4",
+      "items": "Z/0 B/7 Z/8 B/2"
+    },
+    "round": {
+      "limit": "4",
+      "items": "A/8 A/9 B/8 B/9 C/3"
+    }
+  }
+}

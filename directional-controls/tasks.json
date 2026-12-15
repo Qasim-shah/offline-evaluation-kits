@@ -1,0 +1,55 @@
+{
+  "task": "Which controls moved to the wrong side?",
+  "instructions": "Width is the common canvas width in pixels. Each token gives intent/oldLeft/oldWidth/newLeft/newWidth. For M reflect the original rectangle horizontally across the canvas center. For F keep the rectangle fixed. Both expect unchanged width. For each discrepancy emit one-based input position, a colon, observed minus expected left, a slash and observed minus expected width. Include both differences even when one is zero. Use no plus signs. Keep input order, separate with commas, and use - for an exact layout.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "edge": {
+      "width": "100",
+      "items": "M/10/20/90/20 F/0/10/0/10"
+    },
+    "fixed": {
+      "width": "120",
+      "items": "F/10/15/95/15"
+    },
+    "width": {
+      "width": "80",
+      "items": "M/10/20/50/18"
+    },
+    "resize": {
+      "width": "100",
+      "items": "M/5/20/72/23"
+    },
+    "center": {
+      "width": "101",
+      "items": "M/40/21/40/21"
+    },
+    "left": {
+      "width": "60",
+      "items": "M/0/10/50/10"
+    },
+    "right": {
+      "width": "60",
+      "items": "M/50/10/0/10"
+    },
+    "one": {
+      "width": "99",
+      "items": "M/9/20/69/20"
+    },
+    "order": {
+      "width": "90",
+      "items": "F/4/7/4/7 M/1/9/1/9 F/8/6/5/7"
+    },
+    "wide": {
+      "width": "14",
+      "items": "M/0/14/0/14"
+    },
+    "none": {
+      "width": "50",
+      "items": ""
+    },
+    "both": {
+      "width": "80",
+      "items": "M/5/10/70/9 F/10/7/9/8"
+    }
+  }
+}

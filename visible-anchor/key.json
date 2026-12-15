@@ -1,0 +1,14 @@
+{
+  "sliver": "B/50/0",
+  "clip": "A/40/20",
+  "tie": "B/5/0",
+  "order": "Z/5/5",
+  "invisible": "-",
+  "empty": "-",
+  "gap": "A/3/0",
+  "full": "Z/10/0",
+  "negative": "A/12/2",
+  "zero": "-",
+  "thin": "A/1/1",
+  "inside": "B/11/0"
+}

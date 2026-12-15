@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which paragraph should the reader restore?",
+  "type": "object",
+  "required": [
+    "sliver",
+    "clip",
+    "tie",
+    "order",
+    "invisible",
+    "empty",
+    "gap",
+    "full",
+    "negative",
+    "zero",
+    "thin",
+    "inside"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "sliver": {
+      "type": "string",
+      "const": "B/50/0"
+    },
+    "clip": {
+      "type": "string",
+      "const": "A/40/20"
+    },
+    "tie": {
+      "type": "string",
+      "const": "B/5/0"
+    },
+    "order": {
+      "type": "string",
+      "const": "Z/5/5"
+    },
+    "invisible": {
+      "type": "string",
+      "const": "-"
+    },
+    "empty": {
+      "type": "string",
+      "const": "-"
+    },
+    "gap": {
+      "type": "string",
+      "const": "A/3/0"
+    },
+    "full": {
+      "type": "string",
+      "const": "Z/10/0"
+    },
+    "negative": {
+      "type": "string",
+      "const": "A/12/2"
+    },
+    "zero": {
+      "type": "string",
+      "const": "-"
+    },
+    "thin": {
+      "type": "string",
+      "const": "A/1/1"
+    },
+    "inside": {
+      "type": "string",
+      "const": "B/11/0"
+    }
+  }
+}

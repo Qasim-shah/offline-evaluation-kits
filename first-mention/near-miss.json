@@ -1,0 +1,14 @@
+{
+  "restart": "1:UV,5:UV",
+  "internal": "1:UV",
+  "comma": "2:LX",
+  "literal": "1:AX",
+  "substring": "1:A",
+  "twice": "1:A,2:A,4:A",
+  "case": "1:A",
+  "period": "1:R",
+  "leading": "1:V",
+  "mixed": "1:Q,2:X,4:Q,5:X",
+  "none": "1:A",
+  "blank": "0:A"
+}

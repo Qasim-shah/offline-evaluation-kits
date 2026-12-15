@@ -1,0 +1,14 @@
+{
+  "forward": null,
+  "nested": null,
+  "dangling": null,
+  "crossed": null,
+  "orphan": null,
+  "pending": null,
+  "clause": null,
+  "punctuation": null,
+  "wrong": null,
+  "unclosed": null,
+  "empty": null,
+  "adjacent": null
+}

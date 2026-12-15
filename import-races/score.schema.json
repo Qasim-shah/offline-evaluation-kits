@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Should an arriving import replace the title too?",
+  "type": "object",
+  "required": [
+    "title",
+    "plain",
+    "changed",
+    "first-finish",
+    "revert",
+    "touch",
+    "prior",
+    "two",
+    "both-edited",
+    "pending",
+    "later",
+    "rescue"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "const": "body/XA"
+    },
+    "plain": {
+      "type": "string",
+      "const": "both/AA"
+    },
+    "changed": {
+      "type": "string",
+      "const": "skip/0X"
+    },
+    "first-finish": {
+      "type": "string",
+      "const": "both,skip/BB"
+    },
+    "revert": {
+      "type": "string",
+      "const": "body/0A"
+    },
+    "touch": {
+      "type": "string",
+      "const": "skip/00"
+    },
+    "prior": {
+      "type": "string",
+      "const": "both/AA"
+    },
+    "two": {
+      "type": "string",
+      "const": "body,skip/XA"
+    },
+    "both-edited": {
+      "type": "string",
+      "const": "skip/XY"
+    },
+    "pending": {
+      "type": "string",
+      "const": "-/X0"
+    },
+    "later": {
+      "type": "string",
+      "const": "both,body/BB"
+    },
+    "rescue": {
+      "type": "string",
+      "const": "skip,both/BB"
+    }
+  }
+}

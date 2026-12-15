@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Did a mask change the greedy winner?",
+  "type": "object",
+  "required": [
+    "tie",
+    "gap",
+    "negative",
+    "blocked",
+    "missing",
+    "none",
+    "repeated",
+    "tie-after",
+    "zero",
+    "many",
+    "deep",
+    "one"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tie": {
+      "type": "string",
+      "const": "2/10/0"
+    },
+    "gap": {
+      "type": "string",
+      "const": "3/5/80"
+    },
+    "negative": {
+      "type": "string",
+      "const": "1/2/5"
+    },
+    "blocked": {
+      "type": "string",
+      "const": "7/-/-"
+    },
+    "missing": {
+      "type": "string",
+      "const": "7/7/0"
+    },
+    "none": {
+      "type": "string",
+      "const": "4/4/0"
+    },
+    "repeated": {
+      "type": "string",
+      "const": "5/3/2"
+    },
+    "tie-after": {
+      "type": "string",
+      "const": "1/2/9"
+    },
+    "zero": {
+      "type": "string",
+      "const": "0/1/1"
+    },
+    "many": {
+      "type": "string",
+      "const": "5/9/2"
+    },
+    "deep": {
+      "type": "string",
+      "const": "31/4/1"
+    },
+    "one": {
+      "type": "string",
+      "const": "0/-/-"
+    }
+  }
+}

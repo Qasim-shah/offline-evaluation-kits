@@ -1,0 +1,43 @@
+{
+  "task": "Which intervals did readers cross most often in reverse?",
+  "instructions": "Moves consists of tokens Jx>y for a manual jump from boundary x to boundary y or Ax>y for automatic movement. Count only backward manual jumps. Each contributes once throughout [y,x), including the landing boundary and excluding the departure boundary. Report peak depth followed by a colon and all maximal contiguous intervals of that depth in increasing order, written start-end with exclusive ends, comma-separated. Give 0:- if nothing counts.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "cross": {
+      "moves": "J9>2 J7>4 A10>0"
+    },
+    "touch": {
+      "moves": "J3>1 J5>3"
+    },
+    "separate": {
+      "moves": "J5>3 J2>0"
+    },
+    "identical": {
+      "moves": "J7>0 J7>0"
+    },
+    "forward": {
+      "moves": "J2>5 J5>5"
+    },
+    "auto": {
+      "moves": "A5>3 A6>0"
+    },
+    "islands": {
+      "moves": "J12>0 J3>2 J9>7"
+    },
+    "nested": {
+      "moves": "J8>0 J7>2 J5>4"
+    },
+    "counter": {
+      "moves": "J6>2 J2>6"
+    },
+    "large": {
+      "moves": "J999999999>1 J9>2"
+    },
+    "empty": {
+      "moves": ""
+    },
+    "handoff": {
+      "moves": "J4>1 J6>4 J7>2"
+    }
+  }
+}

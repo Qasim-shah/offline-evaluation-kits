@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Can a stale save overwrite a newly created record?",
+  "type": "object",
+  "required": [
+    "reborn",
+    "absent",
+    "twice",
+    "parallel",
+    "fresh",
+    "idle",
+    "refresh",
+    "old",
+    "priority",
+    "survive",
+    "silent",
+    "many"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "reborn": {
+      "type": "string",
+      "const": "new/2.0"
+    },
+    "absent": {
+      "type": "string",
+      "const": "gone/1.-"
+    },
+    "twice": {
+      "type": "string",
+      "const": "ok,old/1.1"
+    },
+    "parallel": {
+      "type": "string",
+      "const": "ok,old/1.1"
+    },
+    "fresh": {
+      "type": "string",
+      "const": "ok/1.2"
+    },
+    "idle": {
+      "type": "string",
+      "const": "-/0.-"
+    },
+    "refresh": {
+      "type": "string",
+      "const": "ok/1.2"
+    },
+    "old": {
+      "type": "string",
+      "const": "old/1.1"
+    },
+    "priority": {
+      "type": "string",
+      "const": "new/2.1"
+    },
+    "survive": {
+      "type": "string",
+      "const": "gone,new,ok/2.1"
+    },
+    "silent": {
+      "type": "string",
+      "const": "-/2.2"
+    },
+    "many": {
+      "type": "string",
+      "const": "new/3.0"
+    }
+  }
+}

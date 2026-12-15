@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which lessons cite the same edition?",
+  "type": "object",
+  "required": [
+    "repeat",
+    "edition",
+    "author",
+    "filter",
+    "reenter",
+    "case",
+    "zeros",
+    "sort",
+    "ignored-first",
+    "same",
+    "empty",
+    "single"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "repeat": {
+      "type": "string",
+      "const": "FA1:2.8+3.8"
+    },
+    "edition": {
+      "type": "string",
+      "const": "SB1:1.4,SB2:1.4"
+    },
+    "author": {
+      "type": "string",
+      "const": "YI2:1.2,YJ2:1.2"
+    },
+    "filter": {
+      "type": "string",
+      "const": "-"
+    },
+    "reenter": {
+      "type": "string",
+      "const": "ZD0:2.3+2.6,AB1:1.1"
+    },
+    "case": {
+      "type": "string",
+      "const": "aB1:1.1,AB1:1.1"
+    },
+    "zeros": {
+      "type": "string",
+      "const": "UV1:1.02+1.2"
+    },
+    "sort": {
+      "type": "string",
+      "const": "AB1:9.1+2.9"
+    },
+    "ignored-first": {
+      "type": "string",
+      "const": "MN1:2.2,XY1:1.1"
+    },
+    "same": {
+      "type": "string",
+      "const": "ST1:4.7"
+    },
+    "empty": {
+      "type": "string",
+      "const": "-"
+    },
+    "single": {
+      "type": "string",
+      "const": "VV2:3.9"
+    }
+  }
+}

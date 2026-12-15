@@ -1,0 +1,43 @@
+{
+  "task": "Which scans are missing after numeric sorting?",
+  "instructions": "Names must be lowercase s, one or more ASCII digits giving a positive page number and the suffix .t. On the first invalid token return bad followed by its one-based input position. Otherwise sort numerically and report source positions, combining alternatives on the same page with + in input order. After a slash report maximal missing page runs from 1 through the largest page as a single number or an inclusive a-b. Separate entries on each side with commas and use - for an empty side.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "padding": {
+      "names": "s10.t s2.t s1.t s02.t"
+    },
+    "front": {
+      "names": "s4.t"
+    },
+    "none": {
+      "names": ""
+    },
+    "dupes": {
+      "names": "s1.t s01.t s001.t"
+    },
+    "gap": {
+      "names": "s3.t s1.t"
+    },
+    "several": {
+      "names": "s7.t s2.t s4.t"
+    },
+    "zero": {
+      "names": "s1.t s00.t"
+    },
+    "case": {
+      "names": "S4.t"
+    },
+    "tail": {
+      "names": "s2.t s3.t.bak"
+    },
+    "sparse": {
+      "names": "s1000000.t s00001.t"
+    },
+    "negative": {
+      "names": "s-1.t s0.t"
+    },
+    "full": {
+      "names": "s02.t s003.t s1.t"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which pages survive overlapping selections?",
+  "type": "object",
+  "required": [
+    "overlap",
+    "default",
+    "all",
+    "out",
+    "reversed",
+    "repeat",
+    "empty",
+    "none",
+    "single",
+    "zero",
+    "front",
+    "edge"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "overlap": {
+      "type": "string",
+      "const": "1,2,3,5,6,7"
+    },
+    "default": {
+      "type": "string",
+      "const": "1,4"
+    },
+    "all": {
+      "type": "string",
+      "const": "1,2,3"
+    },
+    "out": {
+      "type": "string",
+      "const": "bad2"
+    },
+    "reversed": {
+      "type": "string",
+      "const": "bad1"
+    },
+    "repeat": {
+      "type": "string",
+      "const": "3,6"
+    },
+    "empty": {
+      "type": "string",
+      "const": "-"
+    },
+    "none": {
+      "type": "string",
+      "const": "-"
+    },
+    "single": {
+      "type": "string",
+      "const": "3"
+    },
+    "zero": {
+      "type": "string",
+      "const": "bad1"
+    },
+    "front": {
+      "type": "string",
+      "const": "4,5"
+    },
+    "edge": {
+      "type": "string",
+      "const": "1,8,9,10"
+    }
+  }
+}

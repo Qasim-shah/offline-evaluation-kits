@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Can the reader resume at every occurrence of a phrase?",
+  "type": "object",
+  "required": [
+    "overlap",
+    "same",
+    "blanks",
+    "missing",
+    "whole",
+    "repeat",
+    "single",
+    "empty",
+    "long",
+    "inside",
+    "case",
+    "edges"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "overlap": {
+      "type": "string",
+      "const": "1:1-2,3:2-3"
+    },
+    "same": {
+      "type": "string",
+      "const": "1:1-1,2:1-1,3:1-1"
+    },
+    "blanks": {
+      "type": "string",
+      "const": "1:2-4"
+    },
+    "missing": {
+      "type": "string",
+      "const": "-"
+    },
+    "whole": {
+      "type": "string",
+      "const": "1:1-3"
+    },
+    "repeat": {
+      "type": "string",
+      "const": "1:1-2,2:2-3"
+    },
+    "single": {
+      "type": "string",
+      "const": "2:1-1,3:2-2"
+    },
+    "empty": {
+      "type": "string",
+      "const": "-"
+    },
+    "long": {
+      "type": "string",
+      "const": "-"
+    },
+    "inside": {
+      "type": "string",
+      "const": "2:1-1,6:2-3"
+    },
+    "case": {
+      "type": "string",
+      "const": "3:2-3"
+    },
+    "edges": {
+      "type": "string",
+      "const": "3:2-4"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "task": "Which paragraph should the reader restore?",
+  "instructions": "View gives top and bottom pixels. Each box in reading order is label/top/bottom. All intervals exclude their bottom edge. Choose the paragraph with the most visible pixels, preferring the prior label on a positive tie, then the earlier listed paragraph. Report label/visible/offset, where offset counts the pixels of that paragraph clipped above the view, never negative. Return - if no paragraph is visible. Empty prior means no preference.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "sliver": {
+      "view": "90 150",
+      "prior": "A",
+      "boxes": "A/0/100 B/100/190"
+    },
+    "clip": {
+      "view": "20 60",
+      "prior": "",
+      "boxes": "A/0/80"
+    },
+    "tie": {
+      "view": "5 15",
+      "prior": "B",
+      "boxes": "A/0/10 B/10/20"
+    },
+    "order": {
+      "view": "5 15",
+      "prior": "X",
+      "boxes": "Z/0/10 A/10/20"
+    },
+    "invisible": {
+      "view": "10 20",
+      "prior": "A",
+      "boxes": "A/0/10 B/20/30"
+    },
+    "empty": {
+      "view": "4 14",
+      "prior": "",
+      "boxes": ""
+    },
+    "gap": {
+      "view": "0 20",
+      "prior": "",
+      "boxes": "A/6/9 B/18/30"
+    },
+    "full": {
+      "view": "0 10",
+      "prior": "Z",
+      "boxes": "Z/0/10"
+    },
+    "negative": {
+      "view": "-10 10",
+      "prior": "",
+      "boxes": "A/-12/2 B/3/14"
+    },
+    "zero": {
+      "view": "8 8",
+      "prior": "A",
+      "boxes": "A/2/10"
+    },
+    "thin": {
+      "view": "7 9",
+      "prior": "B",
+      "boxes": "A/6/8 B/8/8"
+    },
+    "inside": {
+      "view": "3 20",
+      "prior": "A",
+      "boxes": "A/2/5 B/5/16 C/16/22"
+    }
+  }
+}

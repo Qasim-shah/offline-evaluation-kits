@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which line-end hyphens belong to the word?",
+  "type": "object",
+  "required": [
+    "forms",
+    "paint",
+    "material",
+    "absent",
+    "duplicates",
+    "capital",
+    "twice",
+    "prefix",
+    "nested",
+    "empty-list",
+    "both-parts",
+    "adjacent"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "forms": {
+      "type": "string",
+      "const": "?re-form,canvas"
+    },
+    "paint": {
+      "type": "string",
+      "const": "watercolor"
+    },
+    "material": {
+      "type": "string",
+      "const": "ice-blue"
+    },
+    "absent": {
+      "type": "string",
+      "const": "?river-bank"
+    },
+    "duplicates": {
+      "type": "string",
+      "const": "sunlight"
+    },
+    "capital": {
+      "type": "string",
+      "const": "Rose-bud,rosebud"
+    },
+    "twice": {
+      "type": "string",
+      "const": "tin-can,tin-can"
+    },
+    "prefix": {
+      "type": "string",
+      "const": "?re-sign"
+    },
+    "nested": {
+      "type": "string",
+      "const": "blue-green-gray"
+    },
+    "empty-list": {
+      "type": "string",
+      "const": "?wax-wing"
+    },
+    "both-parts": {
+      "type": "string",
+      "const": "firefly"
+    },
+    "adjacent": {
+      "type": "string",
+      "const": "red-eye,bluebird,?glow-worm"
+    }
+  }
+}

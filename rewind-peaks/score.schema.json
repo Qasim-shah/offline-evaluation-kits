@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which intervals did readers cross most often in reverse?",
+  "type": "object",
+  "required": [
+    "cross",
+    "touch",
+    "separate",
+    "identical",
+    "forward",
+    "auto",
+    "islands",
+    "nested",
+    "counter",
+    "large",
+    "empty",
+    "handoff"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "cross": {
+      "type": "string",
+      "const": "2:4-7"
+    },
+    "touch": {
+      "type": "string",
+      "const": "1:1-5"
+    },
+    "separate": {
+      "type": "string",
+      "const": "1:0-2,3-5"
+    },
+    "identical": {
+      "type": "string",
+      "const": "2:0-7"
+    },
+    "forward": {
+      "type": "string",
+      "const": "0:-"
+    },
+    "auto": {
+      "type": "string",
+      "const": "0:-"
+    },
+    "islands": {
+      "type": "string",
+      "const": "2:2-3,7-9"
+    },
+    "nested": {
+      "type": "string",
+      "const": "3:4-5"
+    },
+    "counter": {
+      "type": "string",
+      "const": "1:2-6"
+    },
+    "large": {
+      "type": "string",
+      "const": "2:2-9"
+    },
+    "empty": {
+      "type": "string",
+      "const": "0:-"
+    },
+    "handoff": {
+      "type": "string",
+      "const": "2:2-6"
+    }
+  }
+}

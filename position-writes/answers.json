@@ -1,0 +1,14 @@
+{
+  "switch": null,
+  "deadline": null,
+  "flush": null,
+  "simultaneous": null,
+  "idle": null,
+  "repeat": null,
+  "none": null,
+  "backwards": null,
+  "same": null,
+  "quiet": null,
+  "flush-due": null,
+  "chain": null
+}

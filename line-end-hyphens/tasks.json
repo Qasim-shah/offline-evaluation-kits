@@ -1,0 +1,55 @@
+{
+  "task": "Which line-end hyphens belong to the word?",
+  "instructions": "Each space-separated pair in cuts is the left and right fragment of one word. The slash stands for a printed hyphen and a line break. Look up both the closed and the hyphenated form in the space-separated, case-sensitive lexicon. Emit the sole supported form. If both or neither occur, retain the hyphen and prefix the word with ?. Join results with commas in input order. A repeated entry adds no support.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "forms": {
+      "lexicon": "reform re-form canvas",
+      "cuts": "re/form can/vas"
+    },
+    "paint": {
+      "lexicon": "watercolor",
+      "cuts": "water/color"
+    },
+    "material": {
+      "lexicon": "ice-blue",
+      "cuts": "ice/blue"
+    },
+    "absent": {
+      "lexicon": "river bank",
+      "cuts": "river/bank"
+    },
+    "duplicates": {
+      "lexicon": "sunlight sunlight",
+      "cuts": "sun/light"
+    },
+    "capital": {
+      "lexicon": "Rose-bud rosebud",
+      "cuts": "Rose/bud rose/bud"
+    },
+    "twice": {
+      "lexicon": "tin-can",
+      "cuts": "tin/can tin/can"
+    },
+    "prefix": {
+      "lexicon": "resign re-sign",
+      "cuts": "re/sign"
+    },
+    "nested": {
+      "lexicon": "blue-green-gray",
+      "cuts": "blue-green/gray"
+    },
+    "empty-list": {
+      "lexicon": "",
+      "cuts": "wax/wing"
+    },
+    "both-parts": {
+      "lexicon": "fire fly firefly",
+      "cuts": "fire/fly"
+    },
+    "adjacent": {
+      "lexicon": "red-eye bluebird",
+      "cuts": "red/eye blue/bird glow/worm"
+    }
+  }
+}

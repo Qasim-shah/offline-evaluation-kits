@@ -1,0 +1,14 @@
+{
+  "cross": "3:4-7",
+  "touch": "2:3-4",
+  "separate": "1:0-5",
+  "identical": "1:0-7",
+  "forward": "1:2-5",
+  "auto": "2:3-5",
+  "islands": "2:2-9",
+  "nested": "2:2-7",
+  "counter": "0:-",
+  "large": "1:1-999999999",
+  "empty": "0:0-0",
+  "handoff": "2:2-4,4-6"
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "When should a burst of reading positions be saved?",
+  "type": "object",
+  "required": [
+    "switch",
+    "deadline",
+    "flush",
+    "simultaneous",
+    "idle",
+    "repeat",
+    "none",
+    "backwards",
+    "same",
+    "quiet",
+    "flush-due",
+    "chain"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "switch": {
+      "type": "string",
+      "const": "6:A2,16:B4"
+    },
+    "deadline": {
+      "type": "string",
+      "const": "5:A1,10:A2"
+    },
+    "flush": {
+      "type": "string",
+      "const": "4:A4"
+    },
+    "simultaneous": {
+      "type": "string",
+      "const": "0:A1,0:B2,3:A3"
+    },
+    "idle": {
+      "type": "string",
+      "const": "6:A2,15:B4"
+    },
+    "repeat": {
+      "type": "string",
+      "const": "12:A1"
+    },
+    "none": {
+      "type": "string",
+      "const": "-"
+    },
+    "backwards": {
+      "type": "string",
+      "const": "9:P3"
+    },
+    "same": {
+      "type": "string",
+      "const": "0:A3"
+    },
+    "quiet": {
+      "type": "string",
+      "const": "-"
+    },
+    "flush-due": {
+      "type": "string",
+      "const": "7:A8,14:B1"
+    },
+    "chain": {
+      "type": "string",
+      "const": "7:A2,9:A3,10:B2"
+    }
+  }
+}

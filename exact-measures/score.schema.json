@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Can the quantities be added without rounding?",
+  "type": "object",
+  "required": [
+    "minute",
+    "mass",
+    "cancel",
+    "negative",
+    "mixed",
+    "unknown",
+    "large",
+    "zero",
+    "reduce",
+    "alias",
+    "three",
+    "base"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "minute": {
+      "type": "string",
+      "const": "61/60 min"
+    },
+    "mass": {
+      "type": "string",
+      "const": "9/8 kg"
+    },
+    "cancel": {
+      "type": "string",
+      "const": "0 m"
+    },
+    "negative": {
+      "type": "string",
+      "const": "-5/4 h"
+    },
+    "mixed": {
+      "type": "string",
+      "const": "mixed2"
+    },
+    "unknown": {
+      "type": "string",
+      "const": "unknown1"
+    },
+    "large": {
+      "type": "string",
+      "const": "9007199254740993007 mm"
+    },
+    "zero": {
+      "type": "string",
+      "const": "0 s"
+    },
+    "reduce": {
+      "type": "string",
+      "const": "3/2 cm"
+    },
+    "alias": {
+      "type": "string",
+      "const": "unknown1"
+    },
+    "three": {
+      "type": "string",
+      "const": "7025 s"
+    },
+    "base": {
+      "type": "string",
+      "const": "-1997 g"
+    }
+  }
+}

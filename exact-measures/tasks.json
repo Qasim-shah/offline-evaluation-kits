@@ -1,0 +1,55 @@
+{
+  "task": "Can the quantities be added without rounding?",
+  "instructions": "Terms are space-separated signed integer/unit pairs. Use these exact groups. One m equals 100 cm or 1000 mm. One kg equals 1000 g. One h equals 60 min or 3600 s. Target is always known. At the first unsupported unit return unknown and its one-based position without spaces. For a known unit outside the target group use mixed and the position instead. Otherwise add exactly and report a reduced fraction or integer, one space and the target. Use a positive denominator, omit /1 and treat no terms as zero.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "minute": {
+      "target": "min",
+      "terms": "1/min 1/s"
+    },
+    "mass": {
+      "target": "kg",
+      "terms": "125/g 1/kg"
+    },
+    "cancel": {
+      "target": "m",
+      "terms": "1/m -100/cm"
+    },
+    "negative": {
+      "target": "h",
+      "terms": "-90/min 900/s"
+    },
+    "mixed": {
+      "target": "cm",
+      "terms": "4/mm 0/s 2/oz"
+    },
+    "unknown": {
+      "target": "g",
+      "terms": "1/G 3/s"
+    },
+    "large": {
+      "target": "mm",
+      "terms": "9007199254740993/m 7/mm"
+    },
+    "zero": {
+      "target": "s",
+      "terms": ""
+    },
+    "reduce": {
+      "target": "cm",
+      "terms": "7/mm 8/mm"
+    },
+    "alias": {
+      "target": "h",
+      "terms": "1/hr"
+    },
+    "three": {
+      "target": "s",
+      "terms": "2/h -3/min 5/s"
+    },
+    "base": {
+      "target": "g",
+      "terms": "-2/kg 3/g"
+    }
+  }
+}

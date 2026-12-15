@@ -1,0 +1,14 @@
+{
+  "space": "tone,shape/5",
+  "later": "body",
+  "empty": "review2",
+  "missing": "unclosed",
+  "duplicate": "review3",
+  "complex": "review2",
+  "blank": "body",
+  "only": "x/end",
+  "nested": "m/4",
+  "invalid": "review2",
+  "unfinished": "review2",
+  "marker": "body"
+}

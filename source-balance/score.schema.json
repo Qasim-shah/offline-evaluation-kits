@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Does a review sample give each source a turn?",
+  "type": "object",
+  "required": [
+    "crowding",
+    "unnamed",
+    "tie",
+    "partial",
+    "exhaust",
+    "none",
+    "zero",
+    "mixed",
+    "numeric",
+    "one",
+    "gap",
+    "round"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "crowding": {
+      "type": "string",
+      "const": "2,3"
+    },
+    "unnamed": {
+      "type": "string",
+      "const": "3,4,2"
+    },
+    "tie": {
+      "type": "string",
+      "const": "1,2"
+    },
+    "partial": {
+      "type": "string",
+      "const": "2,3"
+    },
+    "exhaust": {
+      "type": "string",
+      "const": "3,4,2,1"
+    },
+    "none": {
+      "type": "string",
+      "const": "-"
+    },
+    "zero": {
+      "type": "string",
+      "const": "-"
+    },
+    "mixed": {
+      "type": "string",
+      "const": "2,4,3,5,1"
+    },
+    "numeric": {
+      "type": "string",
+      "const": "2,1"
+    },
+    "one": {
+      "type": "string",
+      "const": "2,1"
+    },
+    "gap": {
+      "type": "string",
+      "const": "2,3,4,1"
+    },
+    "round": {
+      "type": "string",
+      "const": "2,4,5,1"
+    }
+  }
+}

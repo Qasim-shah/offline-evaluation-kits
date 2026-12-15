@@ -1,0 +1,14 @@
+{
+  "switch": "16:B4",
+  "deadline": "10:A2",
+  "flush": "4:A4,5:A4",
+  "simultaneous": "3:A3",
+  "idle": "10:A2,15:B4",
+  "repeat": "8:A1",
+  "none": "0:!",
+  "backwards": "4:P9",
+  "same": "1:A3",
+  "quiet": "9:!",
+  "flush-due": "7:A8,7:A8,14:B1",
+  "chain": "9:A3,10:B2"
+}

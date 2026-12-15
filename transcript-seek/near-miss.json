@@ -1,0 +1,14 @@
+{
+  "pause": "1,1,2,3,3,3",
+  "before": "1,1,1",
+  "no-cues": "wait1,wait1",
+  "back": "end,end,end,end",
+  "marker": "wait1,wait2,wait2,2",
+  "silent": "wait1,end",
+  "one-ms": "wait1,1,1,2",
+  "none": "1",
+  "repeat": "1,end",
+  "tail": "wait2,wait2,end",
+  "internal": "1,2,3",
+  "offset": "end,end,end"
+}

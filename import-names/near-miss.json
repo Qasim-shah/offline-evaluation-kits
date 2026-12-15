@@ -1,0 +1,14 @@
+{
+  "reserved": "Leaf-2,leaf-2-2",
+  "empty": "rock",
+  "first": "Map,MAP,map",
+  "suffix": "red-3",
+  "hole": "kit-4,kit-5",
+  "case": "oak-2",
+  "chain": "x,x-2,x-2-2,x-3",
+  "two": "A-2,B-2",
+  "padded": "x-3",
+  "unchanged": "fern-3",
+  "nested": "m-2,m-2-2,m-2-2-2",
+  "case-reserve": "z-2,Z-2-2,z-3"
+}

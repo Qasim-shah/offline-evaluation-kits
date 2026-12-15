@@ -1,0 +1,55 @@
+{
+  "task": "Can an import preserve names requested later in the batch?",
+  "instructions": "Existing and incoming are space-separated ASCII stems. Compare case-insensitively but preserve requested spelling in the output. Reserve every incoming original before allocating. In input order, take the original if unused, otherwise append -2, -3 and so on to the entire stem until the candidate is neither used nor reserved. Existing and previously assigned names are used. Report assigned stems in order, comma-separated, or - for an empty batch.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "reserved": {
+      "existing": "leaf",
+      "incoming": "Leaf leaf-2"
+    },
+    "empty": {
+      "existing": "rock",
+      "incoming": ""
+    },
+    "first": {
+      "existing": "",
+      "incoming": "Map MAP map"
+    },
+    "suffix": {
+      "existing": "red-2",
+      "incoming": "red-2"
+    },
+    "hole": {
+      "existing": "kit kit-3",
+      "incoming": "kit kit"
+    },
+    "case": {
+      "existing": "OAK Oak-2",
+      "incoming": "oak"
+    },
+    "chain": {
+      "existing": "",
+      "incoming": "x x x-2 x-3"
+    },
+    "two": {
+      "existing": "a b",
+      "incoming": "B A"
+    },
+    "padded": {
+      "existing": "x x-02",
+      "incoming": "x"
+    },
+    "unchanged": {
+      "existing": "fern-2",
+      "incoming": "fern"
+    },
+    "nested": {
+      "existing": "",
+      "incoming": "m-2 m-2 m-2-2"
+    },
+    "case-reserve": {
+      "existing": "Z",
+      "incoming": "z Z-2 z"
+    }
+  }
+}

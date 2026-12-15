@@ -1,0 +1,14 @@
+{
+  "repeat": "FA1:2.8+3.8",
+  "edition": "SB1:1.4,SB2:1.4",
+  "author": "YI2:1.2,YJ2:1.2",
+  "filter": "-",
+  "reenter": "ZD0:2.3+2.6,AB1:1.1",
+  "case": "aB1:1.1,AB1:1.1",
+  "zeros": "UV1:1.02+1.2",
+  "sort": "AB1:9.1+2.9",
+  "ignored-first": "MN1:2.2,XY1:1.1",
+  "same": "ST1:4.7",
+  "empty": "-",
+  "single": "VV2:3.9"
+}

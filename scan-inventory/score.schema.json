@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which scans are missing after numeric sorting?",
+  "type": "object",
+  "required": [
+    "padding",
+    "front",
+    "none",
+    "dupes",
+    "gap",
+    "several",
+    "zero",
+    "case",
+    "tail",
+    "sparse",
+    "negative",
+    "full"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "padding": {
+      "type": "string",
+      "const": "3,2+4,1/3-9"
+    },
+    "front": {
+      "type": "string",
+      "const": "1/1-3"
+    },
+    "none": {
+      "type": "string",
+      "const": "-/-"
+    },
+    "dupes": {
+      "type": "string",
+      "const": "1+2+3/-"
+    },
+    "gap": {
+      "type": "string",
+      "const": "2,1/2"
+    },
+    "several": {
+      "type": "string",
+      "const": "2,3,1/1,3,5-6"
+    },
+    "zero": {
+      "type": "string",
+      "const": "bad2"
+    },
+    "case": {
+      "type": "string",
+      "const": "bad1"
+    },
+    "tail": {
+      "type": "string",
+      "const": "bad2"
+    },
+    "sparse": {
+      "type": "string",
+      "const": "2,1/2-999999"
+    },
+    "negative": {
+      "type": "string",
+      "const": "bad1"
+    },
+    "full": {
+      "type": "string",
+      "const": "3,1,2/-"
+    }
+  }
+}

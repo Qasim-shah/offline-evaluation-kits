@@ -1,0 +1,14 @@
+{
+  "reborn": "ok/2.1",
+  "absent": "ok/1.1",
+  "twice": "ok,ok/1.2",
+  "parallel": "ok,ok/1.2",
+  "fresh": "old/1.1",
+  "idle": "-/0.0",
+  "refresh": "old/1.1",
+  "old": "ok/1.2",
+  "priority": "old/2.1",
+  "survive": "gone,ok,old/2.1",
+  "silent": "-/1.3",
+  "many": "old/3.0"
+}

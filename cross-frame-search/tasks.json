@@ -1,0 +1,55 @@
+{
+  "task": "Can the reader resume at every occurrence of a phrase?",
+  "instructions": "Every letter stands for one word token. A slash advances to the next frame. Empty frames count toward frame numbers but add no tokens and do not interrupt a phrase. Search the concatenated token sequence for the nonempty exact query. Include overlapping matches. For each, emit start:first-last using the one-based global token start and the inclusive frame numbers containing its endpoints. Separate matches by commas. Use - for no matches.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "overlap": {
+      "frames": "A/BA/BA",
+      "query": "ABA"
+    },
+    "same": {
+      "frames": "AAAA",
+      "query": "AA"
+    },
+    "blanks": {
+      "frames": "/A//B/",
+      "query": "AB"
+    },
+    "missing": {
+      "frames": "A/B",
+      "query": "BA"
+    },
+    "whole": {
+      "frames": "AB/CD/E",
+      "query": "ABCDE"
+    },
+    "repeat": {
+      "frames": "A/A/A",
+      "query": "AA"
+    },
+    "single": {
+      "frames": "BA/A",
+      "query": "A"
+    },
+    "empty": {
+      "frames": "//",
+      "query": "A"
+    },
+    "long": {
+      "frames": "A/BC",
+      "query": "ABCA"
+    },
+    "inside": {
+      "frames": "XABCY/AB/C",
+      "query": "ABC"
+    },
+    "case": {
+      "frames": "ab/A/B",
+      "query": "AB"
+    },
+    "edges": {
+      "frames": "XX/A//B/XX",
+      "query": "AB"
+    }
+  }
+}

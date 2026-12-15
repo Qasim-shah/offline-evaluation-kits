@@ -1,0 +1,14 @@
+{
+  "space": "tone,shape/6",
+  "later": "hue/5",
+  "empty": "body",
+  "missing": "tag/end",
+  "duplicate": "a/5",
+  "complex": "a/end",
+  "blank": "a/end",
+  "only": "x/4",
+  "nested": "m,p/end",
+  "invalid": "Title/end",
+  "unfinished": "unclosed",
+  "marker": "k/end"
+}

@@ -1,0 +1,14 @@
+{
+  "short": "1/1/clear",
+  "mixed": "5/0/clear",
+  "label": "-/0/open",
+  "empty": "-/0/clear",
+  "plain": "1,4/2/clear",
+  "double": "2/1/clear",
+  "nested": "-/1/clear",
+  "restart": "-/0/open",
+  "long": "4/0/clear",
+  "unfinished": "2/1/open",
+  "sibling": "3,7/0/clear",
+  "back": "-/1/clear"
+}

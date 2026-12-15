@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Is the playback clock actually late?",
+  "type": "object",
+  "required": [
+    "reset",
+    "anchors",
+    "early",
+    "exact",
+    "catch-up",
+    "same",
+    "empty",
+    "long",
+    "gaps",
+    "offset",
+    "single",
+    "tie"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "reset": {
+      "type": "string",
+      "const": "3,6,-4/6"
+    },
+    "anchors": {
+      "type": "string",
+      "const": "-/0"
+    },
+    "early": {
+      "type": "string",
+      "const": "-3,-6/6"
+    },
+    "exact": {
+      "type": "string",
+      "const": "0,0/0"
+    },
+    "catch-up": {
+      "type": "string",
+      "const": "9,0/9"
+    },
+    "same": {
+      "type": "string",
+      "const": "-5,-10/10"
+    },
+    "empty": {
+      "type": "string",
+      "const": "-/0"
+    },
+    "long": {
+      "type": "string",
+      "const": "0,1/1"
+    },
+    "gaps": {
+      "type": "string",
+      "const": "1,-1/1"
+    },
+    "offset": {
+      "type": "string",
+      "const": "1,2,3/3"
+    },
+    "single": {
+      "type": "string",
+      "const": "32/32"
+    },
+    "tie": {
+      "type": "string",
+      "const": "-4,4/4"
+    }
+  }
+}

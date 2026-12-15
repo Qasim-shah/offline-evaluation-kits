@@ -1,0 +1,67 @@
+{
+  "task": "Which side of a fixed reading point clips first?",
+  "instructions": "Budgets gives left and right space in that order. Frames gives space-separated left/right extents at 100 percent. Sizes lists allowed positive percentages. Scale both extents exactly, without rounding. Return the largest allowed size fitting every frame on both sides, or 0 if none. After a colon list every overflow at the next larger allowed size, or the smallest size if none fit. Use one-based frame number and L or R in frame order, left first, comma-separated. Use - if there is no larger size.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "offset": {
+      "budgets": "60 50",
+      "sizes": "80 100 125",
+      "frames": "60/10 30/40"
+    },
+    "both": {
+      "budgets": "10 10",
+      "sizes": "50 100",
+      "frames": "15/16"
+    },
+    "tight": {
+      "budgets": "30 24",
+      "sizes": "100 120",
+      "frames": "25/20"
+    },
+    "none": {
+      "budgets": "2 3",
+      "sizes": "80 90",
+      "frames": "5/4"
+    },
+    "fraction": {
+      "budgets": "10 7",
+      "sizes": "90 101",
+      "frames": "10/1"
+    },
+    "zero": {
+      "budgets": "0 20",
+      "sizes": "50 100",
+      "frames": "0/18"
+    },
+    "unsorted": {
+      "budgets": "5 5",
+      "sizes": "200 50 110 50",
+      "frames": "5/4"
+    },
+    "edges": {
+      "budgets": "20 20",
+      "sizes": "75 100",
+      "frames": "21/8 4/26"
+    },
+    "blank": {
+      "budgets": "5 5",
+      "sizes": "50 100",
+      "frames": ""
+    },
+    "many": {
+      "budgets": "4 6",
+      "sizes": "50 75",
+      "frames": "8/12 6/9"
+    },
+    "right": {
+      "budgets": "8 3",
+      "sizes": "40 80 150",
+      "frames": "1/4"
+    },
+    "exact": {
+      "budgets": "1 2",
+      "sizes": "10 20",
+      "frames": "10/20"
+    }
+  }
+}

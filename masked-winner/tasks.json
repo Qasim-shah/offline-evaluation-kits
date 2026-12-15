@@ -1,0 +1,55 @@
+{
+  "task": "Did a mask change the greedy winner?",
+  "instructions": "Row contains distinct space-separated integer ID/score pairs. The largest signed score wins, with ties going to the smallest numeric ID. First select using the whole row. Remove all IDs listed in blocked, ignoring unknowns and repetitions, then select again. Report original ID, remaining winner ID and the original winning score minus the remaining winning score, separated by slashes. If all are removed, replace both final fields with -. Never add candidates absent from the row.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "tie": {
+      "row": "10/7 2/7 5/4",
+      "blocked": "2"
+    },
+    "gap": {
+      "row": "3/90 1/1 5/10",
+      "blocked": "3"
+    },
+    "negative": {
+      "row": "1/-2 2/-7 0/-9",
+      "blocked": "1"
+    },
+    "blocked": {
+      "row": "3/4 7/9",
+      "blocked": "3 7"
+    },
+    "missing": {
+      "row": "4/5 7/6",
+      "blocked": "0 8"
+    },
+    "none": {
+      "row": "4/5",
+      "blocked": ""
+    },
+    "repeated": {
+      "row": "5/3 3/1",
+      "blocked": "5 5"
+    },
+    "tie-after": {
+      "row": "1/9 12/0 2/0",
+      "blocked": "1"
+    },
+    "zero": {
+      "row": "0/0 1/-1",
+      "blocked": "0"
+    },
+    "many": {
+      "row": "5/11 4/10 9/9",
+      "blocked": "5 4"
+    },
+    "deep": {
+      "row": "31/-1000 4/-1001",
+      "blocked": "31"
+    },
+    "one": {
+      "row": "0/8",
+      "blocked": "0"
+    }
+  }
+}

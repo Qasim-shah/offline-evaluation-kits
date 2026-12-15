@@ -1,0 +1,55 @@
+{
+  "task": "What should light up when playback seeks into a pause?",
+  "instructions": "Spans are ordered non-overlapping start/end pairs in milliseconds, one per word. Number from 1. Include the start and exclude the end. A zero-length span is never active. For each independent time query in given order return the active word number. In silence return wait followed by the next word with positive duration, or end if none remains. Ignore zero-length words as targets but still count them when numbering. Join with commas. No queries gives -.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "pause": {
+      "spans": "0/20 20/40 60/80",
+      "times": "19 20 40 59 60 80"
+    },
+    "before": {
+      "spans": "10/12",
+      "times": "0 9 10"
+    },
+    "no-cues": {
+      "spans": "",
+      "times": "0 1"
+    },
+    "back": {
+      "spans": "1/5 7/10",
+      "times": "10 8 3 6"
+    },
+    "marker": {
+      "spans": "5/5 9/10",
+      "times": "0 5 8 9"
+    },
+    "silent": {
+      "spans": "3/3",
+      "times": "0 3"
+    },
+    "one-ms": {
+      "spans": "1/2 2/3",
+      "times": "0 1 2 3"
+    },
+    "none": {
+      "spans": "0/9",
+      "times": ""
+    },
+    "repeat": {
+      "spans": "0/2",
+      "times": "1 1 1 2"
+    },
+    "tail": {
+      "spans": "0/5 10/10",
+      "times": "5 9 10"
+    },
+    "internal": {
+      "spans": "1/2 2/2 2/4",
+      "times": "1 2 3"
+    },
+    "offset": {
+      "spans": "60000/60010",
+      "times": "59999 60009 60010"
+    }
+  }
+}

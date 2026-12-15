@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which word should carry a standalone mark?",
+  "type": "object",
+  "required": [
+    "forward",
+    "nested",
+    "dangling",
+    "crossed",
+    "orphan",
+    "pending",
+    "clause",
+    "punctuation",
+    "wrong",
+    "unclosed",
+    "empty",
+    "adjacent"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "forward": {
+      "type": "string",
+      "const": "BLUE/(SKY)."
+    },
+    "nested": {
+      "type": "string",
+      "const": "[(UP)]"
+    },
+    "dangling": {
+      "type": "string",
+      "const": "open3"
+    },
+    "crossed": {
+      "type": "string",
+      "const": "bad4"
+    },
+    "orphan": {
+      "type": "string",
+      "const": "bad1"
+    },
+    "pending": {
+      "type": "string",
+      "const": "bad3"
+    },
+    "clause": {
+      "type": "string",
+      "const": "(A/B)/C"
+    },
+    "punctuation": {
+      "type": "string",
+      "const": "YES!?"
+    },
+    "wrong": {
+      "type": "string",
+      "const": "bad2"
+    },
+    "unclosed": {
+      "type": "string",
+      "const": "open2"
+    },
+    "empty": {
+      "type": "string",
+      "const": "-"
+    },
+    "adjacent": {
+      "type": "string",
+      "const": "A,/[B]./(C)"
+    }
+  }
+}

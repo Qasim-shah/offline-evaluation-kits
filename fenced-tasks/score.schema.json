@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Are the apparent tasks actually examples?",
+  "type": "object",
+  "required": [
+    "short",
+    "mixed",
+    "label",
+    "empty",
+    "plain",
+    "double",
+    "nested",
+    "restart",
+    "long",
+    "unfinished",
+    "sibling",
+    "back"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "short": {
+      "type": "string",
+      "const": "1/1/clear"
+    },
+    "mixed": {
+      "type": "string",
+      "const": "5/0/clear"
+    },
+    "label": {
+      "type": "string",
+      "const": "-/0/open"
+    },
+    "empty": {
+      "type": "string",
+      "const": "-/0/clear"
+    },
+    "plain": {
+      "type": "string",
+      "const": "1,4/2/clear"
+    },
+    "double": {
+      "type": "string",
+      "const": "2/1/clear"
+    },
+    "nested": {
+      "type": "string",
+      "const": "-/1/clear"
+    },
+    "restart": {
+      "type": "string",
+      "const": "-/0/open"
+    },
+    "long": {
+      "type": "string",
+      "const": "4/0/clear"
+    },
+    "unfinished": {
+      "type": "string",
+      "const": "2/1/open"
+    },
+    "sibling": {
+      "type": "string",
+      "const": "3,7/0/clear"
+    },
+    "back": {
+      "type": "string",
+      "const": "-/1/clear"
+    }
+  }
+}

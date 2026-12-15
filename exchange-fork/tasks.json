@@ -1,0 +1,55 @@
+{
+  "task": "Which history can follow an edited question?",
+  "instructions": "Each character of log represents one record. Q is a question, R a reply and a dot an annotation. First check that target names a one-based Q record, otherwise return target. Ignore the target and everything after it. In the prefix skip annotations and require complete QR pairs. Report bad followed by the original position of the first out-of-turn record. If the prefix ends with an unanswered Q return open followed by its position. On success report retained record numbers comma-separated, or - for none, and append /new for the replacement question.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "retired": {
+      "log": "Q.R.QRQR",
+      "target": "5"
+    },
+    "first": {
+      "log": "QRQR",
+      "target": "1"
+    },
+    "reply": {
+      "log": "QRQR",
+      "target": "2"
+    },
+    "orphan": {
+      "log": "RQRQ",
+      "target": "4"
+    },
+    "pending": {
+      "log": "Q..Q",
+      "target": "4"
+    },
+    "double": {
+      "log": "QQR.Q",
+      "target": "5"
+    },
+    "annotations": {
+      "log": "..Q.",
+      "target": "3"
+    },
+    "late": {
+      "log": "QRQRRQ",
+      "target": "3"
+    },
+    "outside": {
+      "log": "QR",
+      "target": "3"
+    },
+    "missing": {
+      "log": "",
+      "target": "1"
+    },
+    "deeper": {
+      "log": ".QRQ.RQ",
+      "target": "7"
+    },
+    "priority": {
+      "log": "RR.",
+      "target": "3"
+    }
+  }
+}

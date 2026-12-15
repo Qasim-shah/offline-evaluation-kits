@@ -1,0 +1,43 @@
+{
+  "task": "Should an arriving import replace the title too?",
+  "instructions": "Title and body start at 0 with independent revisions. Each event has a letter and value. Sv starts import v and snapshots both revisions. Tv and Bv edit the named field, incrementing its revision even for a repeated value. Fv finishes that import. If the body revision changed, skip both writes. Otherwise write body v and also title v if its revision is unchanged. Every write increments its field revision. Output skip, body or both per finish, comma-separated, then a slash and final title and body concatenated. No finishes gives - before the slash.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "title": {
+      "events": "SA TX FA"
+    },
+    "plain": {
+      "events": "SA FA"
+    },
+    "changed": {
+      "events": "SA BX FA"
+    },
+    "first-finish": {
+      "events": "SA SB FB FA"
+    },
+    "revert": {
+      "events": "SA TX T0 FA"
+    },
+    "touch": {
+      "events": "SA B0 FA"
+    },
+    "prior": {
+      "events": "TX BY SA FA"
+    },
+    "two": {
+      "events": "SA TX SB FA FB"
+    },
+    "both-edited": {
+      "events": "SA TX BY FA"
+    },
+    "pending": {
+      "events": "SA TX"
+    },
+    "later": {
+      "events": "SA FA SB TB FB"
+    },
+    "rescue": {
+      "events": "SA BX SB FA FB"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task": "Where should a timed reading stop?",
+  "instructions": "Times are positive integer seconds per paragraph, in order. Partition into nonempty consecutive blocks each lasting at most cap seconds. Minimize block count, then total squared unused seconds over all blocks including the last, then the numeric list of block ends in lexicographic order. Report the comma-separated one-based last paragraph of every block, a slash and the total squared cost. Empty input gives -/0. If any paragraph exceeds cap, return long followed by the first such position.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "tail": {
+      "cap": "10",
+      "times": "6 3 4"
+    },
+    "tie": {
+      "cap": "8",
+      "times": "4 4 4"
+    },
+    "full": {
+      "cap": "7",
+      "times": "2 3 2"
+    },
+    "large": {
+      "cap": "6",
+      "times": "2 7 8"
+    },
+    "none": {
+      "cap": "5",
+      "times": ""
+    },
+    "one": {
+      "cap": "10",
+      "times": "6"
+    },
+    "odd": {
+      "cap": "5",
+      "times": "2 2 2 2 2"
+    },
+    "bridge": {
+      "cap": "9",
+      "times": "4 5 1 8"
+    },
+    "forced": {
+      "cap": "5",
+      "times": "4 4 4"
+    },
+    "tiny": {
+      "cap": "1",
+      "times": "1 1 1"
+    },
+    "first": {
+      "cap": "4",
+      "times": "9 2"
+    },
+    "middle": {
+      "cap": "10",
+      "times": "7 2 4 2 7"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "offset": "100:1L",
+  "both": "50:1L,1R",
+  "tight": "120:-",
+  "none": "0:1L,1R",
+  "fraction": "90:1L",
+  "zero": "100:-",
+  "unsorted": "50:1L",
+  "edges": "75:1L,2R",
+  "blank": "100:-",
+  "many": "50:1L,1R,2L,2R",
+  "right": "40:1R",
+  "exact": "10:1L,1R"
+}

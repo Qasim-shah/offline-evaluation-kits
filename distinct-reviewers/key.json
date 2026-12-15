@@ -1,0 +1,14 @@
+{
+  "shortage": "0:1,2,3",
+  "greedy": "1:BA",
+  "permutations": "6:ABC",
+  "empty": "1:-",
+  "vacant": "0:2",
+  "repeats": "1:AB",
+  "alone": "3:A",
+  "alternatives": "3:AB",
+  "ties": "0:1,2",
+  "distant": "0:1,4",
+  "chain": "2:ABC",
+  "spare": "4:AC"
+}

@@ -1,0 +1,43 @@
+{
+  "task": "Which word should carry a standalone mark?",
+  "instructions": "Tokens are space-separated uppercase words or individual marks. Start a frame per word. Queue opening ( and [ for the next word. Append any of ) ] ! ? . , to the previous frame. If there is no previous word, a pending opening still needs its word, or a closing bracket mismatches the most recent unmatched opening, return bad and the one-based position of that offending closing or trailing mark. At end return open and the position of the earliest still unmatched opening if any. Otherwise join frames with /, keeping punctuation order, or return - for empty input.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "forward": {
+      "tokens": "BLUE ( SKY ) ."
+    },
+    "nested": {
+      "tokens": "[ ( UP ) ]"
+    },
+    "dangling": {
+      "tokens": "A B ["
+    },
+    "crossed": {
+      "tokens": "( [ A ) ]"
+    },
+    "orphan": {
+      "tokens": ". A"
+    },
+    "pending": {
+      "tokens": "A ( . B )"
+    },
+    "clause": {
+      "tokens": "( A B ) C"
+    },
+    "punctuation": {
+      "tokens": "YES ! ?"
+    },
+    "wrong": {
+      "tokens": "A ]"
+    },
+    "unclosed": {
+      "tokens": "A [ B ( C"
+    },
+    "empty": {
+      "tokens": ""
+    },
+    "adjacent": {
+      "tokens": "A , [ B ] . ( C )"
+    }
+  }
+}

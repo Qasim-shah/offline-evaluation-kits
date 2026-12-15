@@ -1,0 +1,79 @@
+{
+  "task": "How much text does a short study list cover?",
+  "instructions": "Inputs use space-separated case-sensitive tokens. Every occurrence of a known word counts as covered. Exclude known words and skip words from the study list. A known word that is also skipped still counts as covered. Choose up to budget distinct remaining words for the largest gain in covered occurrences. Rank by decreasing frequency, then earliest appearance. Return the chosen words in that order, comma-separated or -, followed by :before>after/total using occurrence counts. Total includes all tokens, even skipped ones.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "tie": {
+      "budget": "1",
+      "known": "oak",
+      "skip": "reed",
+      "passage": "oak moss fern oak fern moss reed"
+    },
+    "known": {
+      "budget": "2",
+      "known": "a",
+      "skip": "",
+      "passage": "a a a b c"
+    },
+    "skip": {
+      "budget": "1",
+      "known": "",
+      "skip": "fog",
+      "passage": "fog fog fog rain"
+    },
+    "overlap": {
+      "budget": "2",
+      "known": "a",
+      "skip": "a b",
+      "passage": "a b c a"
+    },
+    "nothing": {
+      "budget": "3",
+      "known": "",
+      "skip": "",
+      "passage": ""
+    },
+    "zero": {
+      "budget": "0",
+      "known": "oak",
+      "skip": "",
+      "passage": "oak ash ash"
+    },
+    "case": {
+      "budget": "1",
+      "known": "Oak",
+      "skip": "",
+      "passage": "oak Oak oak"
+    },
+    "all": {
+      "budget": "3",
+      "known": "a b",
+      "skip": "",
+      "passage": "b a b"
+    },
+    "frequency": {
+      "budget": "2",
+      "known": "",
+      "skip": "",
+      "passage": "c b a b a a"
+    },
+    "repeated": {
+      "budget": "9",
+      "known": "",
+      "skip": "",
+      "passage": "x x x"
+    },
+    "blocked": {
+      "budget": "3",
+      "known": "",
+      "skip": "x y",
+      "passage": "x y"
+    },
+    "order": {
+      "budget": "2",
+      "known": "",
+      "skip": "",
+      "passage": "z a b b a z"
+    }
+  }
+}

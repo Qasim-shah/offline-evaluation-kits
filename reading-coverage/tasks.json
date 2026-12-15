@@ -1,0 +1,55 @@
+{
+  "task": "Did playback reach every token?",
+  "instructions": "The source has size distinct positions named A, B, C and so on. Each letter records one display of that position, including repeats in a single frame. Slashes separate frames and empty frames count. Return unique/repeated/completion. Count displays beyond the first at each position as repeated. Use the one-based index of the first frame by whose end every position has appeared, even if more frames follow. Use - if incomplete or 0 for an empty source.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "overlap": {
+      "size": "4",
+      "frames": "AB/BC/CD"
+    },
+    "stall": {
+      "size": "3",
+      "frames": "AA/A"
+    },
+    "trail": {
+      "size": "2",
+      "frames": "BA/BA/B"
+    },
+    "empty": {
+      "size": "0",
+      "frames": ""
+    },
+    "blank": {
+      "size": "2",
+      "frames": "//A//B"
+    },
+    "within": {
+      "size": "2",
+      "frames": "AABB"
+    },
+    "missing": {
+      "size": "4",
+      "frames": "AD/C"
+    },
+    "none": {
+      "size": "1",
+      "frames": ""
+    },
+    "reverse": {
+      "size": "5",
+      "frames": "E/D/C/B/A"
+    },
+    "bookend": {
+      "size": "3",
+      "frames": "C/AB/"
+    },
+    "single": {
+      "size": "1",
+      "frames": "//AAA/A"
+    },
+    "zigzag": {
+      "size": "6",
+      "frames": "ACF/FB/BED/AC"
+    }
+  }
+}

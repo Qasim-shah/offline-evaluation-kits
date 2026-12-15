@@ -1,0 +1,43 @@
+{
+  "task": "Can every review role have a different reviewer?",
+  "instructions": "Each space-separated group is one role in order. Letters are eligible reviewer IDs, with - for nobody. Deduplicate within a group. Assign one different ID per role. Return the number of valid assignments followed by a colon and the alphabetically first assignment in role order. With zero roles use 1:-. If impossible, return 0: and the shortest comma-separated list of increasing one-based role numbers whose combined eligible pool is smaller than the list. Break ties by numeric lexicographic order.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "shortage": {
+      "roles": "AB AB AB C"
+    },
+    "greedy": {
+      "roles": "AB A"
+    },
+    "permutations": {
+      "roles": "ABC ABC ABC"
+    },
+    "empty": {
+      "roles": ""
+    },
+    "vacant": {
+      "roles": "B - A -"
+    },
+    "repeats": {
+      "roles": "AA AB"
+    },
+    "alone": {
+      "roles": "CBA"
+    },
+    "alternatives": {
+      "roles": "AB BC"
+    },
+    "ties": {
+      "roles": "A A B B"
+    },
+    "distant": {
+      "roles": "A BC D A"
+    },
+    "chain": {
+      "roles": "AB BC CA"
+    },
+    "spare": {
+      "roles": "AB CD"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "task": "Can a stale save overwrite a newly created record?",
+  "instructions": "One record starts absent at generation 0. C creates it, increments generation and sets revision to 0. D deletes it but keeps generation. E increments a live revision. R plus a label stores the current live generation and revision under that label. W plus the label attempts a save using that unchanged snapshot. Report gone if absent, new for a generation mismatch, old for a revision mismatch, otherwise ok and increment revision. Join write results with commas or use - if none. Append /generation.revision using - for an absent revision. All reads and ordinary edits are on live records.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "reborn": {
+      "ops": "C Ra D C Wa"
+    },
+    "absent": {
+      "ops": "C Ra D Wa"
+    },
+    "twice": {
+      "ops": "C Ra Wa Wa"
+    },
+    "parallel": {
+      "ops": "C Ra Rb Wb Wa"
+    },
+    "fresh": {
+      "ops": "C E Ra Wa"
+    },
+    "idle": {
+      "ops": ""
+    },
+    "refresh": {
+      "ops": "C Ra E Ra Wa"
+    },
+    "old": {
+      "ops": "C Ra E Wa"
+    },
+    "priority": {
+      "ops": "C Ra D C E Wa"
+    },
+    "survive": {
+      "ops": "C Ra D Wa C Rb Wa Wb"
+    },
+    "silent": {
+      "ops": "C E D C E E"
+    },
+    "many": {
+      "ops": "C Ra D C D C Wa"
+    }
+  }
+}

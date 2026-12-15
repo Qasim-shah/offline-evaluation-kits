@@ -1,0 +1,55 @@
+{
+  "task": "Where should a glossary interrupt reading?",
+  "instructions": "Terms and text are space-separated tokens. A slash token begins a fresh section. A token beginning with ~ is a literal example and never uses up a definition. Strip only trailing commas and exclamation marks before matching. Keep periods and case. Emit the first eligible occurrence of each exact term in each section as position:term, comma-separated in encounter order. Number all source tokens from 1 including separators and examples. Return - if none.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "restart": {
+      "terms": "UV",
+      "text": "~UV UV, UV / UV"
+    },
+    "internal": {
+      "terms": "U.V. UV",
+      "text": "U.V. UV! U.V."
+    },
+    "comma": {
+      "terms": "LX",
+      "text": "LX!!, LX"
+    },
+    "literal": {
+      "terms": "AX",
+      "text": "~AX ~AX,"
+    },
+    "substring": {
+      "terms": "A",
+      "text": "AA BA A"
+    },
+    "twice": {
+      "terms": "A A",
+      "text": "A A / A A"
+    },
+    "case": {
+      "terms": "A a",
+      "text": "a A a"
+    },
+    "period": {
+      "terms": "R",
+      "text": "R. R"
+    },
+    "leading": {
+      "terms": "V",
+      "text": "/ / V /"
+    },
+    "mixed": {
+      "terms": "Q X",
+      "text": "X Q / Q X"
+    },
+    "none": {
+      "terms": "",
+      "text": "A / A"
+    },
+    "blank": {
+      "terms": "A",
+      "text": ""
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which history can follow an edited question?",
+  "type": "object",
+  "required": [
+    "retired",
+    "first",
+    "reply",
+    "orphan",
+    "pending",
+    "double",
+    "annotations",
+    "late",
+    "outside",
+    "missing",
+    "deeper",
+    "priority"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "retired": {
+      "type": "string",
+      "const": "1,3/new"
+    },
+    "first": {
+      "type": "string",
+      "const": "-/new"
+    },
+    "reply": {
+      "type": "string",
+      "const": "target"
+    },
+    "orphan": {
+      "type": "string",
+      "const": "bad1"
+    },
+    "pending": {
+      "type": "string",
+      "const": "open1"
+    },
+    "double": {
+      "type": "string",
+      "const": "bad2"
+    },
+    "annotations": {
+      "type": "string",
+      "const": "-/new"
+    },
+    "late": {
+      "type": "string",
+      "const": "1,2/new"
+    },
+    "outside": {
+      "type": "string",
+      "const": "target"
+    },
+    "missing": {
+      "type": "string",
+      "const": "target"
+    },
+    "deeper": {
+      "type": "string",
+      "const": "2,3,4,6/new"
+    },
+    "priority": {
+      "type": "string",
+      "const": "target"
+    }
+  }
+}

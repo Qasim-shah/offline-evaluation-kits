@@ -1,0 +1,55 @@
+{
+  "task": "How many shortest readings does an unspaced line have?",
+  "instructions": "Cover the full line from left to right with words from the space-separated list. Reuse is allowed. Ignore duplicate entries. Minimize the number of words. Return count:ends where count is the number of distinct optimal splits and ends is the lexicographically smallest numeric vector of exclusive character end offsets among those splits, comma-separated. Start at offset zero. Include the final end. For an empty line return 1:-. For no cover return none.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "two-cuts": {
+      "words": "a ab b c bc",
+      "line": "abc"
+    },
+    "dead-end": {
+      "words": "abc ab cd",
+      "line": "abcd"
+    },
+    "reuse": {
+      "words": "aa a",
+      "line": "aaaaa"
+    },
+    "whole": {
+      "words": "abc ab a c",
+      "line": "abc"
+    },
+    "hole": {
+      "words": "a c",
+      "line": "abc"
+    },
+    "blank": {
+      "words": "a b",
+      "line": ""
+    },
+    "dedupe": {
+      "words": "xy xy x y",
+      "line": "xy"
+    },
+    "double": {
+      "words": "a ab bc c",
+      "line": "abcabc"
+    },
+    "many": {
+      "words": "a aa aaa",
+      "line": "aaaaaaa"
+    },
+    "prefix": {
+      "words": "car cart toon",
+      "line": "cartoon"
+    },
+    "case": {
+      "words": "A b",
+      "line": "ab"
+    },
+    "long": {
+      "words": "abcdefghij ab cdefghijk k",
+      "line": "abcdefghijk"
+    }
+  }
+}

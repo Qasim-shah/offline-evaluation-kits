@@ -1,0 +1,14 @@
+{
+  "overlap": "4/2/2",
+  "stall": "3/0/2",
+  "trail": "2/3/3",
+  "empty": "0/0/-",
+  "blank": "2/0/2",
+  "within": "2/0/1",
+  "missing": "4/0/1",
+  "none": "0/0/0",
+  "reverse": "5/0/1",
+  "bookend": "3/0/3",
+  "single": "1/3/1",
+  "zigzag": "6/2/3"
+}

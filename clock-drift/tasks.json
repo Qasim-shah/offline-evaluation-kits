@@ -1,0 +1,55 @@
+{
+  "task": "Is the playback clock actually late?",
+  "instructions": "Runs contains space-separated millisecond timestamps. A slash indicates a deliberate interruption and starts an independent sequence. The first timestamp in each nonempty sequence is an anchor. Starting one step after it, compare all further timestamps with their scheduled times on this fixed grid. Report actual minus scheduled for each non-anchor sample in order, comma-separated, then a slash and the largest absolute error. Give no plus sign for late ticks. No samples to score gives -/0.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "reset": {
+      "step": "100",
+      "runs": "0 103 206/900 996"
+    },
+    "anchors": {
+      "step": "20",
+      "runs": "7/100/220"
+    },
+    "early": {
+      "step": "50",
+      "runs": "5 52 99"
+    },
+    "exact": {
+      "step": "12",
+      "runs": "20 32 44"
+    },
+    "catch-up": {
+      "step": "10",
+      "runs": "0 19 20"
+    },
+    "same": {
+      "step": "5",
+      "runs": "0 0 0"
+    },
+    "empty": {
+      "step": "8",
+      "runs": ""
+    },
+    "long": {
+      "step": "4",
+      "runs": "10000 10004/20000 20005"
+    },
+    "gaps": {
+      "step": "10",
+      "runs": "/1 12//21 30/"
+    },
+    "offset": {
+      "step": "7",
+      "runs": "8 16 24 32"
+    },
+    "single": {
+      "step": "60",
+      "runs": "100 192"
+    },
+    "tie": {
+      "step": "40",
+      "runs": "0 36 84"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Which side of a fixed reading point clips first?",
+  "type": "object",
+  "required": [
+    "offset",
+    "both",
+    "tight",
+    "none",
+    "fraction",
+    "zero",
+    "unsorted",
+    "edges",
+    "blank",
+    "many",
+    "right",
+    "exact"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "offset": {
+      "type": "string",
+      "const": "100:1L"
+    },
+    "both": {
+      "type": "string",
+      "const": "50:1L,1R"
+    },
+    "tight": {
+      "type": "string",
+      "const": "120:-"
+    },
+    "none": {
+      "type": "string",
+      "const": "0:1L,1R"
+    },
+    "fraction": {
+      "type": "string",
+      "const": "90:1L"
+    },
+    "zero": {
+      "type": "string",
+      "const": "100:-"
+    },
+    "unsorted": {
+      "type": "string",
+      "const": "50:1L"
+    },
+    "edges": {
+      "type": "string",
+      "const": "75:1L,2R"
+    },
+    "blank": {
+      "type": "string",
+      "const": "100:-"
+    },
+    "many": {
+      "type": "string",
+      "const": "50:1L,1R,2L,2R"
+    },
+    "right": {
+      "type": "string",
+      "const": "40:1R"
+    },
+    "exact": {
+      "type": "string",
+      "const": "10:1L,1R"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Can every review role have a different reviewer?",
+  "type": "object",
+  "required": [
+    "shortage",
+    "greedy",
+    "permutations",
+    "empty",
+    "vacant",
+    "repeats",
+    "alone",
+    "alternatives",
+    "ties",
+    "distant",
+    "chain",
+    "spare"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "shortage": {
+      "type": "string",
+      "const": "0:1,2,3"
+    },
+    "greedy": {
+      "type": "string",
+      "const": "1:BA"
+    },
+    "permutations": {
+      "type": "string",
+      "const": "6:ABC"
+    },
+    "empty": {
+      "type": "string",
+      "const": "1:-"
+    },
+    "vacant": {
+      "type": "string",
+      "const": "0:2"
+    },
+    "repeats": {
+      "type": "string",
+      "const": "1:AB"
+    },
+    "alone": {
+      "type": "string",
+      "const": "3:A"
+    },
+    "alternatives": {
+      "type": "string",
+      "const": "3:AB"
+    },
+    "ties": {
+      "type": "string",
+      "const": "0:1,2"
+    },
+    "distant": {
+      "type": "string",
+      "const": "0:1,4"
+    },
+    "chain": {
+      "type": "string",
+      "const": "2:ABC"
+    },
+    "spare": {
+      "type": "string",
+      "const": "4:AC"
+    }
+  }
+}

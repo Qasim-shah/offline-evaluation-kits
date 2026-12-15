@@ -1,0 +1,14 @@
+{
+  "forward": "BLUE/(SKY).",
+  "nested": "[(UP)]",
+  "dangling": "open3",
+  "crossed": "bad4",
+  "orphan": "bad1",
+  "pending": "bad3",
+  "clause": "(A/B)/C",
+  "punctuation": "YES!?",
+  "wrong": "bad2",
+  "unclosed": "open2",
+  "empty": "-",
+  "adjacent": "A,/[B]./(C)"
+}

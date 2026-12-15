@@ -1,0 +1,43 @@
+{
+  "task": "Are the apparent tasks actually examples?",
+  "instructions": "Each space-separated symbol is one line. An o is unchecked, an x is checked and a dot is text. Runs of B represent backticks and runs of T represent tildes. Outside a fence, three or more of the same marker opens a fence, with optional trailing + for a language label. Close only with the same marker at least as long and no label. Ignore all other lines inside, including apparent openers. Return comma-separated one-based unchecked line numbers or -, checked count and final state clear or open, separated by slashes.",
+  "format": "Give one JSON object keyed by every case label. Each answer is one exact string. No other keys. Case labels are identifiers only.",
+  "cases": {
+    "short": {
+      "lines": "o BBBB+ o BBB x BBBBB x"
+    },
+    "mixed": {
+      "lines": "TTT BBB o TTT o"
+    },
+    "label": {
+      "lines": "BBB o BBB+ x"
+    },
+    "empty": {
+      "lines": ""
+    },
+    "plain": {
+      "lines": "o . x o x"
+    },
+    "double": {
+      "lines": "TT o BB x"
+    },
+    "nested": {
+      "lines": "BBB TTT o TTT BBB x"
+    },
+    "restart": {
+      "lines": "TTT TTT BBB"
+    },
+    "long": {
+      "lines": "TTT+ x TTTTT o"
+    },
+    "unfinished": {
+      "lines": "x o BBB o ."
+    },
+    "sibling": {
+      "lines": "BBB BBB o TTT x TTT o"
+    },
+    "back": {
+      "lines": "BBB+ BBBB+ o BBBB x"
+    }
+  }
+}
